@@ -1,0 +1,101 @@
+/* Kanagawa-macOS minimal userChrome.css for Firefox
+ * Setup:
+ *   1. In about:config set toolkit.legacyUserProfileCustomizations.stylesheets = true
+ *   2. Symlink this file to ~/.config/mozilla/firefox/<your-profile>/chrome/userChrome.css
+ *   3. Restart Firefox
+ */
+
+:root {
+  --kanagawa-base: #1f1f28;
+  --kanagawa-mantle: #16161d;
+  --kanagawa-surface: #2a2a37;
+  --kanagawa-border: #363646;
+  --kanagawa-text: #dcd7ba;
+  --kanagawa-muted: #727169;
+  --kanagawa-blue: #7e9cd8;
+  --kanagawa-red: #e46876;
+  --kanagawa-yellow: #e6c384;
+  --kanagawa-green: #98bb6c;
+  --kanagawa-inactive-dot: #49495c;
+
+  --toolbar-bgcolor: var(--kanagawa-base) !important;
+  --toolbar-color: var(--kanagawa-text) !important;
+  --lwt-accent-color: var(--kanagawa-mantle) !important;
+  --lwt-text-color: var(--kanagawa-text) !important;
+  --toolbar-field-background-color: var(--kanagawa-surface) !important;
+  --toolbar-field-color: var(--kanagawa-text) !important;
+  --toolbar-field-border-color: var(--kanagawa-border) !important;
+  --toolbar-field-focus-background-color: var(--kanagawa-surface) !important;
+  --toolbar-field-focus-border-color: var(--kanagawa-blue) !important;
+  --tab-selected-bgcolor: var(--kanagawa-surface) !important;
+  --tab-selected-textcolor: var(--kanagawa-text) !important;
+}
+
+/* Clean rounded macOS-feel floating tabs */
+.tab-background {
+  border-radius: 8px !important;
+  margin-block: 4px !important;
+}
+
+.tabbrowser-tab[selected] .tab-background {
+  background-color: var(--kanagawa-surface) !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35) !important;
+}
+
+/* Rounded URL bar */
+#urlbar-background {
+  border-radius: 10px !important;
+}
+
+#nav-bar {
+  box-shadow: none !important;
+  border-bottom: 1px solid var(--kanagawa-surface) !important;
+}
+
+/* Circular Kanagawa traffic lights in Firefox CSD titlebar */
+.titlebar-buttonbox {
+  gap: 6px !important;
+  padding-inline: 10px !important;
+  align-items: center !important;
+}
+
+.titlebar-button {
+  width: 13px !important;
+  height: 13px !important;
+  min-width: 13px !important;
+  min-height: 13px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border-radius: 999px !important;
+  transition: opacity 120ms ease, transform 120ms ease !important;
+}
+
+.titlebar-button > .toolbarbutton-icon {
+  opacity: 0 !important;
+  width: 8px !important;
+  height: 8px !important;
+  fill: var(--kanagawa-base) !important;
+  stroke: var(--kanagawa-base) !important;
+}
+
+.titlebar-buttonbox:hover .titlebar-button > .toolbarbutton-icon {
+  opacity: 1 !important;
+}
+
+.titlebar-close {
+  background-color: var(--kanagawa-red) !important;
+}
+.titlebar-min {
+  background-color: var(--kanagawa-yellow) !important;
+}
+.titlebar-max,
+.titlebar-restore {
+  background-color: var(--kanagawa-green) !important;
+}
+
+:root:-moz-window-inactive .titlebar-close,
+:root:-moz-window-inactive .titlebar-min,
+:root:-moz-window-inactive .titlebar-max,
+:root:-moz-window-inactive .titlebar-restore {
+  background-color: var(--kanagawa-inactive-dot) !important;
+}

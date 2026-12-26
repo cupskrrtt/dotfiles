@@ -1,0 +1,84 @@
+/* Kanagawa-macOS polish for GTK3 apps (Thunar, DBeaver, Pavucontrol, Lutris, LibreOffice) */
+
+/* Circular Kanagawa traffic lights for GTK3 CSD headerbars */
+headerbar button.titlebutton.close,
+headerbar button.titlebutton.minimize,
+headerbar button.titlebutton.maximize {
+  min-width: 14px;
+  min-height: 14px;
+  padding: 0;
+  margin: 0 3px;
+  border-radius: 999px;
+  border: none;
+  box-shadow: none;
+  color: transparent;
+  transition: all 120ms ease;
+}
+
+headerbar button.titlebutton.close {
+  background-color: #e46876;
+}
+headerbar button.titlebutton.minimize {
+  background-color: #e6c384;
+}
+headerbar button.titlebutton.maximize {
+  background-color: #98bb6c;
+}
+
+headerbar:backdrop button.titlebutton.close,
+headerbar:backdrop button.titlebutton.minimize,
+headerbar:backdrop button.titlebutton.maximize {
+  background-color: #49495c;
+}
+
+headerbar button.titlebutton.close:hover,
+headerbar button.titlebutton.minimize:hover,
+headerbar button.titlebutton.maximize:hover {
+  color: #1f1f28;
+}
+headerbar:backdrop button.titlebutton.close:hover {
+  background-color: #e46876;
+}
+headerbar:backdrop button.titlebutton.minimize:hover {
+  background-color: #e6c384;
+}
+headerbar:backdrop button.titlebutton.maximize:hover {
+  background-color: #98bb6c;
+}
+
+/* Finder-like two-tone depth and rounded rows in Thunar */
+.thunar .sidebar,
+.thunar .sidebar .view {
+  background-color: #16161d;
+}
+
+.thunar .sidebar treeview.view:selected {
+  background-color: #2d4f67;
+  color: #dcd7ba;
+  border-radius: 6px;
+}
+
+.thunar .standard-view .view {
+  background-color: #1f1f28;
+}
+
+.thunar toolbar {
+  background-color: #1f1f28;
+  border-bottom: 1px solid #2a2a37;
+  padding: 4px 6px;
+}
+
+/* Soft rounded menus & popovers */
+menu,
+.menu,
+popover.background {
+  border-radius: 10px;
+  border: 1px solid #363646;
+}
+
+menu menuitem,
+.menu menuitem {
+  border-radius: 6px;
+  margin: 2px 4px;
+  padding: 5px 10px;
+}

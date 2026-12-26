@@ -6,10 +6,39 @@
 	<submenu></submenu>
 	<unique-id>1795252765224314-1</unique-id>
 	<command>alacritty --working-directory %f</command>
-	<description>Example for a custom action</description>
+	<description>Open Alacritty in this folder</description>
 	<range></range>
 	<patterns>*</patterns>
 	<startup-notify/>
 	<directories/>
+</action>
+<action>
+	<icon>nvim</icon>
+	<name>Open in Neovim</name>
+	<submenu></submenu>
+	<unique-id>1795252765224314-2</unique-id>
+	<command>alacritty -e nvim %f</command>
+	<description>Edit file or directory in Neovim</description>
+	<range></range>
+	<patterns>*</patterns>
+	<directories/>
+	<text-files/>
+	<other-files/>
+</action>
+<action>
+	<icon>edit-copy</icon>
+	<name>Copy Path</name>
+	<submenu></submenu>
+	<unique-id>1795252765224314-3</unique-id>
+	<command>printf '%s' %f | wl-copy</command>
+	<description>Copy full file path to Wayland clipboard</description>
+	<range></range>
+	<patterns>*</patterns>
+	<directories/>
+	<audio-files/>
+	<image-files/>
+	<other-files/>
+	<text-files/>
+	<video-files/>
 </action>
 </actions>

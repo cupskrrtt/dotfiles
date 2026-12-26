@@ -1,0 +1,71 @@
+# Kanagawa-macOS — Custom labwc theme (Kanagawa Wave × macOS ergonomics)
+
+# Borders (subtle 1px glass-like rim)
+border.width: 1
+window.active.border.color: #363646
+window.inactive.border.color: #252530
+
+# Titlebar (unified Kanagawa Wave base so header melts into apps)
+window.active.title.bg: flat solid
+window.active.title.bg.color: #1f1f28
+window.inactive.title.bg: flat solid
+window.inactive.title.bg.color: #16161d
+
+# Title text (centered, Inter)
+window.active.label.text.color: #dcd7ba
+window.inactive.label.text.color: #727169
+window.label.text.justify: center
+
+# Titlebar sizing & circular Kanagawa traffic lights
+window.titlebar.padding.width: 12
+window.titlebar.padding.height: 6
+window.button.width: 18
+window.button.height: 18
+window.button.spacing: 4
+window.button.hover.bg.color: #00000000
+
+# Soft macOS-style elevation drop shadows
+window.active.shadow.size: 42
+window.inactive.shadow.size: 24
+window.active.shadow.color: #00000078
+window.inactive.shadow.color: #00000042
+
+# Menus
+menu.width.min: 180
+menu.width.max: 320
+menu.border.width: 1
+menu.border.color: #363646
+menu.items.padding.x: 12
+menu.items.padding.y: 6
+menu.items.bg.color: #1f1f28
+menu.items.text.color: #dcd7ba
+menu.items.active.bg.color: #2d4f67
+menu.items.active.text.color: #dcd7ba
+menu.separator.width: 1
+menu.separator.padding.width: 8
+menu.separator.padding.height: 4
+menu.separator.color: #2a2a37
+menu.title.bg.color: #16161d
+menu.title.text.color: #7e9cd8
+menu.title.text.justify: center
+
+# OSD & Thumbnail Window Switcher
+osd.bg.color: #1f1f28ee
+osd.border.color: #363646
+osd.border.width: 1
+osd.label.text.color: #dcd7ba
+
+osd.window-switcher.style-thumbnail.padding: 12
+osd.window-switcher.style-thumbnail.item.width: 220
+osd.window-switcher.style-thumbnail.item.height: 150
+osd.window-switcher.style-thumbnail.item.padding: 8
+osd.window-switcher.style-thumbnail.item.active.border.width: 2
+osd.window-switcher.style-thumbnail.item.active.border.color: #7e9cd8
+osd.window-switcher.style-thumbnail.item.active.bg.color: #2a2a37
+osd.window-switcher.style-thumbnail.item.icon.size: 24
+osd.window-switcher.preview.border.width: 2
+osd.window-switcher.preview.border.color: #7e9cd8
+
+osd.workspace-switcher.boxes.width: 22
+osd.workspace-switcher.boxes.height: 10
+osd.workspace-switcher.boxes.border.width: 1

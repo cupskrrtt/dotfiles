@@ -1,25 +1,73 @@
 <?xml version="1.0" ?>
 <labwc_config>
   <theme>
-    <name>noctalia</name>
+    <name>Kanagawa-macOS</name>
+    <icon>Colloid-Nord-Dark</icon>
+    <cornerRadius>12</cornerRadius>
+    <dropShadows>yes</dropShadows>
+    <titlebar>
+      <layout>close,iconify,max:</layout>
+      <showTitle>yes</showTitle>
+    </titlebar>
+    <font place="ActiveWindow">
+      <name>JetBrainsMono Nerd Font</name>
+      <size>10</size>
+      <weight>medium</weight>
+    </font>
+    <font place="InactiveWindow">
+      <name>JetBrainsMono Nerd Font</name>
+      <size>10</size>
+      <weight>normal</weight>
+    </font>
+    <font place="MenuHeader">
+      <name>JetBrainsMono Nerd Font</name>
+      <size>10</size>
+      <weight>bold</weight>
+    </font>
+    <font place="MenuItem">
+      <name>JetBrainsMono Nerd Font</name>
+      <size>10</size>
+      <weight>normal</weight>
+    </font>
+    <font place="OnScreenDisplay">
+      <name>JetBrainsMono Nerd Font</name>
+      <size>10</size>
+      <weight>medium</weight>
+    </font>
   </theme>
+
+  <desktops>
+    <number>1</number>
+  </desktops>
+
   <placement>
     <policy>center</policy>
   </placement>
-  <windowRule identifier="*">
-    <action name="Center" />
-  </windowRule>
-	<outputs>
-	  <output>
-	    <name>HDMI-A-1</name>   <!-- your display name -->
-	    <refreshRate>75</refreshRate>
-	  </output>
-	</outputs>
-	<core>
-	    <monitor>
-	        <vrr>adaptive</vrr>
-	    </monitor>
-	</core>
+
+  <windowSwitcher preview="yes" outlines="no">
+    <osd show="yes" style="thumbnail" output="focused" thumbnailLabelFormat="%T" />
+  </windowSwitcher>
+
+  <windowRules>
+    <windowRule identifier="Alacritty" serverDecoration="yes" />
+    <windowRule identifier="bruno" serverDecoration="yes" />
+    <windowRule identifier="ryujinx" serverDecoration="yes" />
+    <windowRule identifier="sklauncher" serverDecoration="yes" />
+  </windowRules>
+
+  <outputs>
+    <output>
+      <name>HDMI-A-1</name>
+      <refreshRate>75</refreshRate>
+    </output>
+  </outputs>
+
+  <core>
+    <monitor>
+      <vrr>adaptive</vrr>
+    </monitor>
+  </core>
+
   <keyboard>
     <default />
     <keybind key="W-d">
@@ -31,9 +79,15 @@
     <keybind key="A-space">
       <action name="Execute" command="noctalia msg panel-toggle launcher" />
     </keybind>
-		<keybind key="Super+F">
-		  <action name="ToggleFullscreen"/>
-		</keybind>
+    <keybind key="W-f">
+      <action name="ToggleFullscreen" />
+    </keybind>
+    <keybind key="W-q">
+      <action name="Close" />
+    </keybind>
+    <keybind key="W-m">
+      <action name="Iconify" />
+    </keybind>
     <keybind key="A-l">
       <action name="Execute" command="noctalia msg session lock" />
     </keybind>

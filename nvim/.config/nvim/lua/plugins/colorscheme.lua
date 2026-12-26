@@ -1,7 +1,10 @@
---vim.pack.add({ "https://github.com/rose-pine/neovim" })
 vim.pack.add({
-	{ src = "https://github.com/bluz71/vim-moonfly-colors", name = "moonfly" },
+	{ src = "https://github.com/rebelot/kanagawa.nvim", name = "kanagawa" },
 })
 
---vim.cmd("colorscheme rose-pine")
-vim.cmd("colorscheme moonfly")
+require("kanagawa").setup({
+	transparent = true,
+	theme = "wave",
+})
+
+vim.cmd("colorscheme kanagawa-wave")

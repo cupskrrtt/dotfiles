@@ -1,0 +1,55 @@
+/* Kanagawa-macOS polish for GTK4 / libadwaita apps (e.g., LACT) */
+
+windowcontrols > button.close,
+windowcontrols > button.minimize,
+windowcontrols > button.maximize {
+  min-width: 14px;
+  min-height: 14px;
+  padding: 0;
+  margin: 0 4px;
+  border-radius: 999px;
+  border: none;
+  box-shadow: none;
+}
+
+windowcontrols > button.close > image,
+windowcontrols > button.minimize > image,
+windowcontrols > button.maximize > image {
+  min-width: 14px;
+  min-height: 14px;
+  padding: 0;
+  border-radius: 999px;
+  color: transparent;
+  transition: all 120ms ease;
+}
+
+windowcontrols > button.close > image {
+  background-color: #e46876;
+}
+windowcontrols > button.minimize > image {
+  background-color: #e6c384;
+}
+windowcontrols > button.maximize > image {
+  background-color: #98bb6c;
+}
+
+window:backdrop windowcontrols > button.close > image,
+window:backdrop windowcontrols > button.minimize > image,
+window:backdrop windowcontrols > button.maximize > image {
+  background-color: #49495c;
+}
+
+windowcontrols > button.close:hover > image,
+windowcontrols > button.minimize:hover > image,
+windowcontrols > button.maximize:hover > image {
+  color: #1f1f28;
+}
+window:backdrop windowcontrols > button.close:hover > image {
+  background-color: #e46876;
+}
+window:backdrop windowcontrols > button.minimize:hover > image {
+  background-color: #e6c384;
+}
+window:backdrop windowcontrols > button.maximize:hover > image {
+  background-color: #98bb6c;
+}

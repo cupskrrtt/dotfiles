@@ -1,17 +1,49 @@
 [bar.default]
+background_opacity = 0.85
+border_width = 1.0
 center = [ "workspaces" ]
+concave_edge_corners = false
 end = [ "clock", "volume", "tray", "privacy", "session" ]
 font_family = "JetBrainsMonoNL NF"
+font_weight = 500
 margin_ends = 0
+padding = 12
+radius = 0
+radius_bottom_left = 0
+radius_bottom_right = 0
+radius_top_left = 0
+radius_top_right = 0
 start = [ "cpu", "ram", "network_rx", "network_tx" ]
+thickness = 30
 widget_spacing = 13
+
+[brightness]
+enable_ddcutil = true
+minimum_brightness = 0.8999999798834324
+sync_all_monitors = true
 
 [config]
 
 [dock]
 auto_hide = true
+background_opacity = 0.82
+border_width = 1.0
+concave_edge_corners = false
 enabled = true
+icon_shadow = true
+icon_size = 44
+item_spacing = 8
+magnification = true
+magnification_scale = 1.35
+main_axis_padding = 14
+margin_edge = 8
+radius = 18
+radius_bottom_left = 18
+radius_bottom_right = 18
+radius_top_left = 18
+radius_top_right = 18
 reserve_space = false
+shadow = true
 show_dots = true
 
 [lockscreen_widgets]
@@ -78,14 +110,26 @@ widget_order = [ "lockscreen-login-box@WL-1", "lockscreen-login-box@HDMI-A-1" ]
         show_unlock_hint = true
         show_weather = true
 
+[nightlight]
+temperature_night = 3100
+
 [shell]
 font_family = "JetBrainsMonoNL NF"
+polkit_agent = true
+
+    [shell.launcher]
+    search_position = "top"
+    width = 640
 
 [theme]
-builtin = "Rosé Pine"
+builtin = "Kanagawa"
+mode = "dark"
+source = "builtin"
+sync_color_scheme = true
 
     [theme.templates]
-    builtin_ids = [ "alacritty", "btop", "labwc", "qt" ]
+    builtin_ids = [ "alacritty", "btop", "gtk3", "gtk4", "qt" ]
+    community_ids = [ "lazydocker", "lazygit" ]
 
 [wallpaper.default]
 path = "/home/cup/Pictures/Wallpapers/ching-yeh.jpg"
