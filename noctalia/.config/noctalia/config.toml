@@ -1,21 +1,31 @@
-[bar.default]
-background_opacity = 0.85
-border_width = 1.0
-center = [ "workspaces" ]
-concave_edge_corners = false
-end = [ "clock", "volume", "tray", "privacy", "session" ]
-font_family = "JetBrainsMonoNL NF"
-font_weight = 500
-margin_ends = 0
-padding = 12
-radius = 0
-radius_bottom_left = 0
-radius_bottom_right = 0
-radius_top_left = 0
-radius_top_right = 0
-start = [ "cpu", "ram", "network_rx", "network_tx" ]
-thickness = 30
-widget_spacing = 13
+[bar]
+order = [ "default" ]
+
+    [bar.default]
+    auto_hide = true
+    auto_hide_delay_ms = 650
+    background_opacity = 0.92
+    border_width = 1.0
+    center = []
+    concave_edge_corners = false
+    enabled = true
+    end = [ "volume", "tray", "local/privacy-dots:dots", "session" ]
+    font_family = "JetBrainsMonoNL NF"
+    font_weight = 500
+    margin_edge = 6
+    margin_ends = 680
+    padding = 14
+    radius = 18
+    radius_bottom_left = 18
+    radius_bottom_right = 18
+    radius_top_left = 18
+    radius_top_right = 18
+    reserve_space = false
+    shadow = true
+    smart_auto_hide = false
+    start = [ "island_datetime" ]
+    thickness = 34
+    widget_spacing = 12
 
 [brightness]
 enable_ddcutil = true
@@ -110,16 +120,91 @@ widget_order = [ "lockscreen-login-box@WL-1", "lockscreen-login-box@HDMI-A-1" ]
         show_unlock_hint = true
         show_weather = true
 
+[location]
+auto_locate = true
+
 [nightlight]
 temperature_night = 3100
+
+[osd]
+
+    [osd.kinds]
+    privacy = false
+
+[plugins]
+enabled = [ "local/privacy-dots" ]
+
+    [[plugins.source]]
+    enabled = true
+    kind = "git"
+    location = "https://github.com/noctalia-dev/official-plugins"
+    name = "official"
+
+    [[plugins.source]]
+    enabled = true
+    kind = "git"
+    location = "https://github.com/noctalia-dev/community-plugins"
+    name = "community"
+
+    [[plugins.source]]
+    enabled = true
+    kind = "path"
+    location = "/home/cup/.config/noctalia/plugins"
+    name = "local"
+
+[weather]
+enabled = true
+unit = "metric"
+
+[widget.island_datetime]
+format = "{:%a %d %b  %H:%M}"
+type = "clock"
+
+    [widget.island_datetime.actions]
+    left = "panel-toggle control-center"
+
+[widget.tray]
+detached_panel = true
+drawer = true
+drawer_background_opacity = 0.92
+drawer_columns = 4
+drawer_item_size = 18
+type = "tray"
 
 [shell]
 font_family = "JetBrainsMonoNL NF"
 polkit_agent = true
+settings_window_translucent = false
+
+    [shell.animation]
+    enabled = true
+    speed = 1.35
 
     [shell.launcher]
     search_position = "top"
     width = 640
+
+    [shell.panel]
+    borders = true
+    clipboard_placement = "floating"
+    clipboard_position = "center"
+    control_center_placement = "floating"
+    control_center_position = "center"
+    launcher_placement = "floating"
+    launcher_position = "center"
+    open_near_click_clipboard = false
+    open_near_click_control_center = false
+    open_near_click_launcher = false
+    open_near_click_session = false
+    open_near_click_wallpaper = false
+    polkit_placement = "floating"
+    polkit_position = "center"
+    session_placement = "floating"
+    session_position = "center"
+    shadow = true
+    transparency_mode = "solid"
+    wallpaper_placement = "floating"
+    wallpaper_position = "center"
 
 [theme]
 builtin = "Kanagawa"

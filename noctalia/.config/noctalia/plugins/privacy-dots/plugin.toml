@@ -1,0 +1,10 @@
+id = "local/privacy-dots"
+name = "Privacy Dots"
+version = "1.0.0"
+plugin_api = 3
+author = "local"
+description = "Dynamic Island colored privacy dots (camera=green, mic=amber, screen=red)"
+
+[[widget]]
+id = "dots"
+entry = "widget.luau"
