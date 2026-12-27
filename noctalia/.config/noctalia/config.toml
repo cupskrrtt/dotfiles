@@ -194,6 +194,9 @@ settings_window_translucent = false
     enabled = true
     speed = 1.35
 
+    [shell.greeter_sync]
+    auto_sync = true
+
     [shell.launcher]
     search_position = "top"
     width = 640
