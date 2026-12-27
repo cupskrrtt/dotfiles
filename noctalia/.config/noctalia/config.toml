@@ -6,14 +6,14 @@ order = [ "default" ]
     auto_hide_delay_ms = 650
     background_opacity = 0.92
     border_width = 1.0
-    center = []
+    center = [ "island_datetime" ]
     concave_edge_corners = false
     enabled = true
     end = [ "volume", "tray", "local/privacy-dots:dots", "session" ]
     font_family = "JetBrainsMonoNL NF"
     font_weight = 500
     margin_edge = 6
-    margin_ends = 680
+    margin_ends = 320
     padding = 14
     radius = 18
     radius_bottom_left = 18
@@ -23,7 +23,7 @@ order = [ "default" ]
     reserve_space = false
     shadow = true
     smart_auto_hide = false
-    start = [ "island_datetime" ]
+    start = [ "cpu", "cpu_temp", "gpu_usage", "gpu_temp", "ram" ]
     thickness = 34
     widget_spacing = 12
 
@@ -155,6 +155,18 @@ enabled = [ "local/privacy-dots" ]
 [weather]
 enabled = true
 unit = "metric"
+
+[widget.cpu_temp]
+stat = "cpu_temp"
+type = "sysmon"
+
+[widget.gpu_usage]
+stat = "gpu_usage"
+type = "sysmon"
+
+[widget.gpu_temp]
+stat = "gpu_temp"
+type = "sysmon"
 
 [widget.island_datetime]
 format = "{:%a %d %b  %H:%M}"
