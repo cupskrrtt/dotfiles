@@ -44,6 +44,15 @@
     <policy>center</policy>
   </placement>
 
+  <snapping>
+    <range>12</range>
+    <cornerRange>50</cornerRange>
+    <topMaximize>yes</topMaximize>
+    <overlay enabled="yes">
+      <delay inner="120" outer="120" />
+    </overlay>
+  </snapping>
+
   <windowSwitcher preview="yes" outlines="no">
     <osd show="yes" style="thumbnail" output="focused" thumbnailLabelFormat="%T" />
   </windowSwitcher>
@@ -87,6 +96,21 @@
     </keybind>
     <keybind key="W-m">
       <action name="Iconify" />
+    </keybind>
+    <keybind key="W-Left">
+      <action name="ToggleSnapToEdge" direction="left" combine="yes" />
+    </keybind>
+    <keybind key="W-Right">
+      <action name="ToggleSnapToEdge" direction="right" combine="yes" />
+    </keybind>
+    <keybind key="W-Up">
+      <action name="ToggleMaximize" />
+    </keybind>
+    <keybind key="W-Down">
+      <action name="UnMaximize" />
+    </keybind>
+    <keybind key="W-c">
+      <action name="ToggleSnapToEdge" direction="center" />
     </keybind>
     <keybind key="A-l">
       <action name="Execute" command="noctalia msg session lock" />
